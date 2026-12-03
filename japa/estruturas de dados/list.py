@@ -30,7 +30,7 @@ print(ordem_crescente)
 # estruturas de remoção de itens
 sonhos = ['ps5', 'carro', 'celular', 'mendigo']
 sonhos.remove('mendigo') # remoção de item pelo conteúdo
-del sonhos[3]   # remoção de item pela posição
+# del sonhos[3]   # remoção de item pela posição
 print(sonhos)
 
 
